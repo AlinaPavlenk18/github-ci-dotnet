@@ -14,6 +14,9 @@ RUN dotnet publish src/GhaCiLab.App/GhaCiLab.App.csproj -c Release -o /app/publi
 
 FROM mcr.microsoft.com/dotnet/runtime:8.0 AS runtime
 
+RUN apt-get update && apt-get install -y --only-upgrade libpcre2-8-0 \
+    && rm -rf /var/lib/apt/lists/*
+
 WORKDIR /app
 
 ARG APP_VERSION=unknown
