@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Pin the full dependency graph (packages.lock.json) and allow restore with locked mode in CI/Docker -->
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+</Project>
