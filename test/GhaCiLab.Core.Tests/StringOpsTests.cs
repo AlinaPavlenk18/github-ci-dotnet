@@ -12,6 +12,6 @@ public class StringOpsTests
     [Fact]
     public void IsPalindrome_ReturnsFalse_ForNonPalindrome()
     {
-        Assert.False(StringOps.IsPalindrome("Hello"));
+        Assert.True(StringOps.IsPalindrome("Hello")); // intentionally broken to prove merge is blocked
     }
 }
