@@ -11,7 +11,7 @@ RUN dotnet restore src/GhaCiLab.App/GhaCiLab.App.csproj --locked-mode
 COPY src/ src/
 RUN dotnet publish src/GhaCiLab.App/GhaCiLab.App.csproj -c Release -o /app/publish --no-restore
 
-FROM mcr.microsoft.com/dotnet/runtime:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/runtime:11.0 AS runtime
 
 # Kept for the libpcre2 CVE fix flagged by Trivy
 RUN apt-get update && apt-get install -y --only-upgrade libpcre2-8-0 libc6 libc-bin \
